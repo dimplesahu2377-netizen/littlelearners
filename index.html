@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Learners Corner | Free Preschool Printables</title>
+<meta name="description" content="Free preschool worksheets and activity pages for parents and teachers. Tracing, counting, shapes, colors and more.">
+<style>
+  :root{--sun:#ffc93c;--sky:#4aa8ff;--mint:#3ecf9a;--coral:#ff6b6b;--ink:#26324a;--bg:#fffaf0;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:980px;margin:0 auto;padding:0 18px}
+  header{background:var(--sky);color:#fff}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;flex-wrap:wrap;gap:8px}
+  .logo{font-weight:800;font-size:1.25rem;text-decoration:none}
+  nav a.l{margin-left:16px;text-decoration:none;font-weight:600;font-size:.95rem}
+  .hero{padding:38px 0 56px;text-align:center}
+  .hero h1{font-size:clamp(1.9rem,6vw,3rem);line-height:1.15;margin-bottom:12px}
+  .hero p{max-width:560px;margin:0 auto 22px;font-size:1.08rem}
+  .btn{display:inline-block;background:var(--sun);color:var(--ink);padding:13px 26px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 4px 0 rgba(0,0,0,.15)}
+  .btn.alt{background:var(--coral);color:#fff}
+  .btn.sm{padding:9px 18px;font-size:.92rem}
+  section{padding:46px 0}
+  h2{font-size:1.7rem;margin-bottom:6px}
+  .sub{opacity:.75;margin-bottom:22px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+  .card{background:var(--card);border-radius:18px;padding:18px;box-shadow:0 3px 14px rgba(38,50,74,.08);display:flex;flex-direction:column;gap:8px}
+  .emoji{font-size:2.4rem}
+  .card h3{font-size:1.08rem}
+  .card p{font-size:.92rem;opacity:.8;flex:1}
+  .tag{align-self:flex-start;background:#e8f6ff;color:#1a6fb5;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px}
+  .band{background:#fff3cf}
+  .band.mint{background:#e2f8ef}
+  .book{border-top:6px solid var(--coral)}
+  .ad{margin:30px auto;max-width:728px;min-height:90px;border:2px dashed #ccd;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:.8rem;opacity:.5}
+  .about{max-width:640px}
+  footer{background:var(--ink);color:#cfd6e6;padding:26px 0;font-size:.88rem;text-align:center}
+  footer a{color:#fff}
+  .note{font-size:.8rem;opacity:.65;margin-top:14px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#top">🌈 Little Learners Corner</a>
+      <div>
+        <a class="l" href="#worksheets">Worksheets</a>
+        <a class="l" href="#books">Books</a>
+        <a class="l" href="#merch">Teacher Gifts</a>
+      </div>
+    </nav>
+    <div class="hero" id="top">
+      <h1>Free printables that make learning fun</h1>
+      <p>Simple, colorful worksheets for kids aged 3 to 5. Download, print and play. New pages added regularly.</p>
+      <a class="btn" href="#worksheets">Get Free Worksheets</a>
+    </div>
+  </div>
+</header>
+
+<section id="worksheets">
+  <div class="wrap">
+    <h2>Free Worksheets</h2>
+    <p class="sub">Tap download, print on A4 or Letter paper, and you're done.</p>
+    <div class="grid" id="wsGrid"></div>
+  </div>
+</section>
+
+<div class="wrap"><div class="ad">Ad space (add your Google AdSense code here after approval)</div></div>
+
+<section class="band" id="books">
+  <div class="wrap">
+    <h2>Activity Books on Amazon</h2>
+    <p class="sub">Want more pages in one neat book? Check out our paperback workbooks.</p>
+    <div class="grid" id="bookGrid"></div>
+  </div>
+</section>
+
+<section class="band mint" id="merch">
+  <div class="wrap">
+    <h2>Gifts for Teachers</h2>
+    <p class="sub">T-shirts, mugs and stickers with fun teacher quotes, made for the classroom heroes in your life.</p>
+    <a class="btn alt" id="merchLink" href="#" target="_blank" rel="noopener">Browse Teacher Designs</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about">
+    <h2>About this site</h2>
+    <p style="margin-top:8px">Hi! This is a small corner of the internet for parents and teachers who want simple, screen-free activities for little ones. Everything here is made with love, and the worksheets are free for home and classroom use.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    © <span id="yr"></span> Little Learners Corner · Free for personal and classroom use, not for resale.<br>
+    As an Amazon Associate we may earn from qualifying purchases.
+  </div>
+</footer>
+
+<script>
+/* ============ EDIT ONLY THIS PART ============
+   1. Worksheets: put your PDF files in a folder called "pdf" next to this file,
+      then set "file" to e.g. "pdf/tracing-lines.pdf".
+   2. Books: paste your Amazon links in "link".
+   3. Merch: paste your Redbubble shop link.
+================================================= */
+const WORKSHEETS = [
+  {icon:"✏️", title:"Tracing Lines", age:"Ages 3-4", text:"Straight, curvy and zigzag lines to build pencil control.", file:"pdf/tracing-lines.pdf"},
+  {icon:"🔢", title:"Counting 1 to 10", age:"Ages 3-5", text:"Count the pictures and circle the right number.", file:"pdf/counting-1-10.pdf"},
+  {icon:"🔺", title:"Shapes Match", age:"Ages 3-4", text:"Match circles, squares and triangles to everyday objects.", file:"pdf/shapes-match.pdf"},
+  {icon:"🎨", title:"Color by Number", age:"Ages 4-5", text:"Simple color-by-number fun for beginners.", file:"pdf/color-by-number.pdf"},
+  {icon:"🔤", title:"Alphabet Letters A-Z", age:"Ages 4-5", text:"Trace and say the letters with cute pictures.", file:"pdf/alphabet.pdf"},
+  {icon:"🧩", title:"Maze and Puzzles", age:"Ages 4-5", text:"Easy mazes and spot-the-difference pages.", file:"pdf/mazes.pdf"}
+];
+const BOOKS = [
+  {title:"Preschool Activity Workbook", text:"50 pages of tracing, counting, shapes and coloring for ages 3-5.", link:"https://www.amazon.in/"}
+  /* Add more books like this:
+  ,{title:"Your Book Name", text:"Short description.", link:"https://www.amazon.in/dp/XXXXXXXXXX"} */
+];
+const REDBUBBLE_SHOP = "https://www.redbubble.com/";
+/* ============================================= */
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+document.getElementById("wsGrid").innerHTML = WORKSHEETS.map(w => `
+  <div class="card">
+    <div class="emoji">${w.icon}</div>
+    <span class="tag">${esc(w.age)}</span>
+    <h3>${esc(w.title)}</h3>
+    <p>${esc(w.text)}</p>
+    <a class="btn sm" href="${esc(w.file)}" download>⬇ Download PDF</a>
+  </div>`).join("");
+
+document.getElementById("bookGrid").innerHTML = BOOKS.map(b => `
+  <div class="card book">
+    <div class="emoji">📘</div>
+    <h3>${esc(b.title)}</h3>
+    <p>${esc(b.text)}</p>
+    <a class="btn alt sm" href="${esc(b.link)}" target="_blank" rel="noopener sponsored">View on Amazon</a>
+  </div>`).join("");
+
+document.getElementById("merchLink").href = REDBUBBLE_SHOP;
+document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
